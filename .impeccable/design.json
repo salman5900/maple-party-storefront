@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T20:05:30Z",
+  "title": "Design System: Maple Party",
+  "extensions": {
+    "colorMeta": {
+      "blush-ground": {
+        "role": "neutral",
+        "displayName": "Soft Blush Ground",
+        "canonical": "#F7EBF0"
+      },
+      "surface-card": {
+        "role": "neutral",
+        "displayName": "Elevated White Card",
+        "canonical": "#FFFFFF"
+      },
+      "blush-secondary": {
+        "role": "neutral",
+        "displayName": "Blush Tint Secondary",
+        "canonical": "#F0DFE6"
+      },
+      "border-subtle": {
+        "role": "neutral",
+        "displayName": "Subtle Rose Border",
+        "canonical": "#E5D2DA"
+      },
+      "ink-primary": {
+        "role": "primary",
+        "displayName": "Plum Charcoal Ink & Dark Footer",
+        "canonical": "#1F161A"
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Mauve Muted Ink",
+        "canonical": "#635259"
+      },
+      "cta-primary": {
+        "role": "primary",
+        "displayName": "Deep Claret Plum CTA",
+        "canonical": "#4A152C"
+      },
+      "cta-hover": {
+        "role": "primary",
+        "displayName": "Deep Claret CTA Hover",
+        "canonical": "#360E20"
+      },
+      "accent-gold": {
+        "role": "secondary",
+        "displayName": "Brushed Champagne Gold",
+        "canonical": "#C59B5F"
+      }
+    },
+    "shadows": [
+      {
+        "name": "editorial-card-shadow",
+        "value": "0 4px 20px rgba(31, 22, 26, 0.06)",
+        "purpose": "Soft warm-tinted elevation on prop cards, look cards, inquiry pills, and editorial containers."
+      },
+      {
+        "name": "overlay-depth",
+        "value": "0 24px 56px -12px rgba(31, 22, 26, 0.22)",
+        "purpose": "PropDetailModal, LookDetailModal, and PartyBagDrawer above dimmed 55% #1F161A scrim."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Deep Claret Plum CTA pill/button used for Bag, Start Quote Bag, + Add to Party Bag, and Send WhatsApp Quote.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\">Bag 0</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: none; border-radius: 9999px; background-color: #4A152C; color: #FFFFFF; font-size: 14px; font-weight: 600; padding: 8px 16px; cursor: pointer; } .ds-btn-primary:hover { background-color: #360E20; }"
+    },
+    {
+      "name": "Secondary Outline Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "1px #4A152C outline button with transparent fill and #F0DFE6 hover state.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\">Save &amp; View Bag</button>",
+      "css": ".ds-btn-secondary { border: 1px solid #4A152C; border-radius: 8px; background-color: transparent; color: #4A152C; font-size: 14px; font-weight: 600; padding: 10px 16px; cursor: pointer; } .ds-btn-secondary:hover { background-color: #F0DFE6; }"
+    },
+    {
+      "name": "Editorial Card",
+      "kind": "card",
+      "refersTo": "card-prop",
+      "description": "#FFFFFF elevated card with 1px #E5D2DA border and soft rgba(31, 22, 26, 0.06) shadow.",
+      "html": "<article class=\"ds-prop-card\">Round Arch</article>",
+      "css": ".ds-prop-card { border: 1px solid #E5D2DA; border-radius: 8px; background-color: #FFFFFF; color: #1F161A; box-shadow: 0 4px 20px rgba(31, 22, 26, 0.06); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Editorial Luxury Soft-Blush Catalog",
+    "overview": "Soft blush canvas (#F7EBF0) with crisp white elevated cards (#FFFFFF), muted mauve metadata (#635259), deep claret-plum conversion controls (#4A152C), disciplined brushed champagne gold (#C59B5F), frosted translucent navigation, and a deep plum-charcoal (#1F161A) editorial footer."
+  }
+}

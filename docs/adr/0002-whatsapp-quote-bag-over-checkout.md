@@ -1,0 +1,3 @@
+# Persistent Party Bag with WhatsApp Quote Handoff Over Checkout
+
+The Maple Party rental catalog provides no published rate card, live inventory quantities, or payment gateway, and local event hosts in Kannur and Taliparamba negotiate custom décor packages directly with staff. We decided to model conversion as a client-persisted Zustand **Party Bag** that compiles selected props, custom boards, event details, branch choice, and service preference into a pre-formatted WhatsApp **Quote Request** (with a one-click clipboard copy fallback), while preserving optional price and deposit fields in the prop schema so published rates can be enabled later without rewriting the storefront.

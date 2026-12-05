@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Local review & temp artifacts
+.impeccable/review/
+.impeccable/mocks/
+
+# Environment & logs
+.env
+.env.*
+*.log
+.DS_Store
